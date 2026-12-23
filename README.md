@@ -42,7 +42,7 @@ State Key Laboratory of Mechanical Transmission, College of Mechanical and Vehic
 
 ## PIGA
 
-![image36](E:\2.Github上传\PIGA\source\image36.png)
+![piga](source/image36.png)
 
 ## Citation
 
